@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Ernest Chidera Ugwu
 
-### Aspiring Data Analyst | Technology Enthusiast | Problem Solver
+# Data Analyst | Technology Enthusiast | Problem Solver
 
 I'm passionate about using technology and data to solve real-world problems, uncover insights, and support informed decision-making.
 
@@ -14,10 +14,10 @@ I'm passionate about using technology and data to solve real-world problems, unc
 ### 🛠️ Technical Skills
 
 - **Data Analysis:** Excel, Python, SQL, MySQL
-- **Data Visualization:** Tableau, Power BI
+- **Data Visualization:*, Power BI
 - **Other Interests:** UI/UX Design, Technology & Innovation
 
-### 📚 Currently Learning
+Experienced in tools such as
 - Python for Data Analytics
 - SQL for Data Analysis
 - Data Cleaning and Exploratory Data Analysis
